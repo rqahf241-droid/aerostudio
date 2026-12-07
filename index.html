@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d7f4ff">
+<title>Aero Studio — разработка сайтов на заказ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+<script src="./config.js" defer></script>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<div id="bubble" aria-hidden="true"></div>
+<div class="site" id="home">
+<header class="wrap top">
+  <a class="brand" href="#home"><span class="orb">✦</span><span>Aero<span class="brand-blue">Studio</span></span></a>
+  <nav aria-label="Навигация"><a href="#home" class="selected">Главная</a><a href="#works">Услуги</a><a href="#order">Оставить заявку</a></nav>
+  <button class="music" type="button" aria-pressed="false"><span aria-hidden="true">♫</span> <span id="music-label">Включить музыку</span></button>
+  <button class="secret" type="button" aria-label="Дополнительная страница"></button>
+</header>
+<main class="wrap">
+<section class="hero">
+  <div class="hero-copy">
+    <div class="available"><i></i> Принимаю заказы</div>
+    <h1>Разработка<br><em>сайтов на заказ</em></h1>
+    <p>Разрабатываю сайты для специалистов и малого бизнеса: визитки, лендинги и портфолио.</p>
+    <div class="hero-actions"><a class="button primary" href="#order">Обсудить проект <span>↗</span></a><a class="button glass" href="#works">Посмотреть услуги <span>↓</span></a></div>
+  </div>
+</section>
+<section class="works" id="works">
+  <div class="heading"><span class="section-icon">✦</span><div><h2>Услуги</h2><p>Варианты разработки и содержание каждого сайта</p></div></div>
+  <div class="cards">
+    <article class="card"><div class="tile aqua" aria-hidden="true"><div class="mock business"><div class="bar">● ● ●</div><div class="mock-inner"><div class="avatar">✦</div><div class="mock-copy"><b></b><i></i><i></i><strong></strong></div></div></div></div><div class="card-content"><h3>Сайт-визитка</h3><p>Компактный сайт для специалиста, небольшой команды или личного бренда.</p><details><summary>Подробнее <span>↗</span></summary><p>На одной странице размещаю информацию о специалисте или компании, перечень услуг, примеры работ и контакты. Добавляю кнопку для связи и адаптирую сайт под мобильные устройства.</p></details></div></article>
+    <article class="card"><div class="tile green" aria-hidden="true"><div class="mock landing"><div class="bar">● ● ●</div><div class="mock-inner"><div class="mock-copy"><b></b><i></i><strong></strong></div><div class="product">✺</div></div></div></div><div class="card-content"><h3>Лендинг</h3><p>Страница для продукта, услуги или события с понятным призывом к действию.</p><details><summary>Подробнее <span>↗</span></summary><p>На странице можно представить продукт, указать стоимость, разместить отзывы и ответы на вопросы. Добавляю форму заявки или записи с учётом задачи проекта.</p></details></div></article>
+    <article class="card"><div class="tile blue" aria-hidden="true"><div class="mock portfolio"><div class="bar">● ● ●</div><div class="mock-gallery"><b></b><b></b><b></b><b></b></div></div></div><div class="card-content"><h3>Портфолио</h3><p>Пространство для проектов, фотографий или других творческих работ.</p><details><summary>Подробнее <span>↗</span></summary><p>Оформляю галерею с описаниями проектов, задач и результатов. Добавляю информацию об авторе и контакты для предложений о сотрудничестве.</p></details></div></article>
+  </div>
+</section>
+<section class="order" id="order">
+  <div><span class="section-icon">✉</span><h2>Заявка на разработку</h2><p>Опишите задачу и укажите контакт для обсуждения проекта.</p></div>
+  <form id="order-form">
+    <label>От кого <span>*</span><input name="sender" required maxlength="100" placeholder="Ваше имя или название компании"></label>
+    <label>Задача <span>*</span><textarea name="task" required maxlength="3000" rows="4" placeholder="Тип сайта, цель и пожелания"></textarea></label>
+    <label>Обратная связь <span>*</span><input name="contact" required maxlength="200" placeholder="Ник в мессенджере или электронная почта"></label>
+    <button class="button primary" type="submit">Отправить заявку <span>↗</span></button>
+    <p class="form-status" id="order-status" role="status"></p>
+  </form>
+</section>
+</main>
+<footer class="wrap footer"><a class="brand" href="#home"><span class="orb">✦</span> AeroStudio</a><span>Сайты на заказ</span><a href="#home">Наверх ↑</a></footer>
+</div>
+<section class="overlay error" id="error" hidden>
+  <a href="#" class="button glass go-home">← На главную</a>
+  <div class="error-core"><span class="orb">✦</span><h1>404</h1><h2>Not Found</h2><p>Страница не найдена</p><input id="touch-code" type="password" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="Код доступа" aria-label="Код доступа"></div>
+</section>
+<section class="overlay sea" id="sea" hidden>
+  <div class="panel wrap">
+    <div class="panel-top"><a href="#" class="button glass go-home">← На главную</a><span>✦ AeroStudio</span></div>
+    <div class="panel-title"><span class="orb">≈</span><h1>Панель моря</h1><p>Заявки и продвижение</p></div>
+    <div class="panel-grid">
+      <section class="panel-card"><div class="panel-head"><h2>Заказы</h2><button id="refresh" type="button" class="button glass">Обновить</button></div>
+      <form id="login" hidden><label>Почта владельца<input type="email" name="email" required autocomplete="username"></label><label>Пароль аккаунта<input type="password" name="password" required autocomplete="current-password"></label><button class="button primary">Войти</button></form>
+      <p id="orders-status" role="status"></p><div id="orders"></div><button id="logout" type="button" class="button glass" hidden>Выйти из аккаунта</button></section>
+      <section class="panel-card"><h2>Продвижение</h2><p>Подборка площадок для публикации услуг и помощник по составлению объявлений.</p><button id="promo" class="button primary" type="button" aria-haspopup="dialog" aria-controls="terminal">Открыть терминал <span>↗</span></button></section>
+    </div>
+  </div>
+</section>
+<dialog id="terminal" aria-labelledby="terminal-title">
+  <header class="terminal-top">
+    <h2 id="terminal-title">Терминал продвижения</h2>
+    <button id="close-terminal" type="button" autofocus>Закрыть <span aria-hidden="true">×</span></button>
+  </header>
+  <div class="terminal-body">
+    <section id="terminal-loading" aria-label="Подготовка подборки">
+      <p>Подготовка подборки · <span id="terminal-time">12 с</span></p>
+      <progress id="terminal-progress" max="12000" value="0" aria-label="Подготовка подборки"></progress>
+      <pre id="terminal-stream" aria-hidden="true"></pre>
+    </section>
+    <p id="terminal-line" role="status"></p>
+    <div id="terminal-results" hidden>
+      <section class="terminal-box">
+        <h3>Где разместить услуги</h3>
+        <p>Помощник подбирает площадки и формирует ссылки для поиска сообществ. Возможность публикации уточняйте в правилах выбранного сообщества.</p>
+        <form id="channel-search">
+          <div class="channel-filters">
+            <label>Город<input name="city" value="Томск" maxlength="60" placeholder="Любой город"></label>
+            <label>Тип площадки<select name="channel"><option value="all">Все варианты</option><option value="groups">Группы и каналы</option><option value="markets">Биржи и сайты услуг</option></select></label>
+          </div>
+          <label>Услуга или аудитория<input name="topic" maxlength="100" placeholder="Например, лендинги для малого бизнеса"></label>
+          <button type="submit">Найти площадки</button>
+        </form>
+        <ul class="channel-list" id="channel-list"></ul>
+        <p id="channel-count" role="status"></p>
+        <button id="more-channels" type="button" aria-controls="channel-list">Ещё</button>
+      </section>
+      <section class="terminal-box">
+        <h3>Aero · Помощник</h3>
+        <p>Составляет черновик объявления из ваших вводных прямо в браузере.</p>
+        <form id="promo-draft">
+          <label>Услуга<select name="service"><option value="business">Сайт-визитка</option><option value="landing">Лендинг</option><option value="portfolio">Портфолио</option></select></label>
+          <label>Формат<select name="format"><option value="community">Пост для сообщества</option><option value="listing">Карточка услуги</option><option value="reply">Отклик на заказ</option></select></label>
+          <label>Для кого <input name="audience" maxlength="120" placeholder="Например, для фотографов"></label>
+          <label>Особенность услуги <input name="feature" maxlength="160" placeholder="Например, подключу форму записи"></label>
+          <button type="submit">Подготовить черновик</button>
+        </form>
+        <div id="draft-result" hidden>
+          <label>Черновик<textarea id="draft-text" rows="7"></textarea></label>
+          <button id="copy-draft" type="button">Скопировать</button> <span id="copy-status" role="status"></span>
+        </div>
+      </section>
+    </div>
+  </div>
+</dialog>
+<audio id="sound" src="./assets/aero.mp3" preload="auto" loop></audio>
+</body>
+</html>
